@@ -4,9 +4,9 @@
   "main": "src/index.ts",
   "types": "src/index.ts",
   "dependencies": {
-    "@monorepo/social-biz": "*",
+    "@monorepo/social-biz": "workspace:*",
     "mobx-react-lite": "*",
-    "react": "*",
-    "react-native": "*"
+    "react": "19.1.0",
+    "react-native": "0.81.5"
   }
 }

@@ -6,8 +6,8 @@
     "ios": "expo run:ios"
   },
   "dependencies": {
-    "@monorepo/common-react-native": "*",
-    "@monorepo/common-ui-react-native": "*",
+    "@monorepo/common-react-native": "workspace:*",
+    "@monorepo/common-ui-react-native": "workspace:*",
     "expo": "~54.0.31",
     "expo-status-bar": "~3.0.9",
     "react": "19.1.0",

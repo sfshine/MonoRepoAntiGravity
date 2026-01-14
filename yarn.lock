@@ -1688,8 +1688,8 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@monorepo/app-biz@workspace:biz/app-biz"
   dependencies:
-    "@monorepo/common-biz": "*"
-    "@monorepo/common-spi": "*"
+    "@monorepo/common-biz": "workspace:*"
+    "@monorepo/common-spi": "workspace:*"
   languageName: unknown
   linkType: soft
 
@@ -1697,17 +1697,17 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@monorepo/app-ui@workspace:ui/app-ui"
   dependencies:
-    "@monorepo/chat-ui": "*"
-    "@monorepo/common-biz": "*"
-    "@monorepo/common-ui": "*"
-    "@monorepo/contact-ui": "*"
-    "@monorepo/social-ui": "*"
-    "@monorepo/user-ui": "*"
+    "@monorepo/chat-ui": "workspace:*"
+    "@monorepo/common-biz": "workspace:*"
+    "@monorepo/common-ui": "workspace:*"
+    "@monorepo/contact-ui": "workspace:*"
+    "@monorepo/social-ui": "workspace:*"
+    "@monorepo/user-ui": "workspace:*"
     "@react-navigation/bottom-tabs": ^6.0.0
     "@react-navigation/native": ^6.0.0
     "@react-navigation/native-stack": ^6.0.0
     "@types/react": ~19.1.10
-    expo: "*"
+    expo: ~54.0.31
     expo-status-bar: "*"
     mobx: "*"
     mobx-react-lite: "*"
@@ -1719,31 +1719,31 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@monorepo/chat-biz@*, @monorepo/chat-biz@workspace:biz/chat-biz":
+"@monorepo/chat-biz@workspace:*, @monorepo/chat-biz@workspace:biz/chat-biz":
   version: 0.0.0-use.local
   resolution: "@monorepo/chat-biz@workspace:biz/chat-biz"
   dependencies:
-    "@monorepo/common-biz": "*"
-    "@monorepo/common-spi": "*"
+    "@monorepo/common-biz": "workspace:*"
+    "@monorepo/common-spi": "workspace:*"
     mobx: ^6.10.0
   languageName: unknown
   linkType: soft
 
-"@monorepo/chat-ui@*, @monorepo/chat-ui@workspace:ui/chat-ui":
+"@monorepo/chat-ui@workspace:*, @monorepo/chat-ui@workspace:ui/chat-ui":
   version: 0.0.0-use.local
   resolution: "@monorepo/chat-ui@workspace:ui/chat-ui"
   dependencies:
-    "@monorepo/chat-biz": "*"
-    "@monorepo/common-biz": "*"
+    "@monorepo/chat-biz": "workspace:*"
+    "@monorepo/common-biz": "workspace:*"
     mobx-react-lite: "*"
-    react: "*"
-    react-native: "*"
+    react: 19.1.0
+    react-native: 0.81.5
   peerDependencies:
     "@react-navigation/native": "*"
   languageName: unknown
   linkType: soft
 
-"@monorepo/common-biz@*, @monorepo/common-biz@workspace:common/common-biz":
+"@monorepo/common-biz@workspace:*, @monorepo/common-biz@workspace:common/common-biz":
   version: 0.0.0-use.local
   resolution: "@monorepo/common-biz@workspace:common/common-biz"
   dependencies:
@@ -1755,11 +1755,11 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@monorepo/common-react-native@*, @monorepo/common-react-native@workspace:platform/common-react-native":
+"@monorepo/common-react-native@workspace:*, @monorepo/common-react-native@workspace:platform/common-react-native":
   version: 0.0.0-use.local
   resolution: "@monorepo/common-react-native@workspace:platform/common-react-native"
   dependencies:
-    "@monorepo/common-spi": "*"
+    "@monorepo/common-spi": "workspace:*"
     expo-modules-core: "*"
   peerDependencies:
     expo: "*"
@@ -1768,17 +1768,17 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@monorepo/common-spi@*, @monorepo/common-spi@workspace:common/common-spi":
+"@monorepo/common-spi@workspace:*, @monorepo/common-spi@workspace:common/common-spi":
   version: 0.0.0-use.local
   resolution: "@monorepo/common-spi@workspace:common/common-spi"
   languageName: unknown
   linkType: soft
 
-"@monorepo/common-ui-react-native@*, @monorepo/common-ui-react-native@workspace:platform/common-ui-react-native":
+"@monorepo/common-ui-react-native@workspace:*, @monorepo/common-ui-react-native@workspace:platform/common-ui-react-native":
   version: 0.0.0-use.local
   resolution: "@monorepo/common-ui-react-native@workspace:platform/common-ui-react-native"
   dependencies:
-    "@monorepo/common-ui": "*"
+    "@monorepo/common-ui": "workspace:*"
     expo-modules-core: "*"
   peerDependencies:
     expo: "*"
@@ -1787,11 +1787,11 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@monorepo/common-ui@*, @monorepo/common-ui@workspace:common/common-ui":
+"@monorepo/common-ui@workspace:*, @monorepo/common-ui@workspace:common/common-ui":
   version: 0.0.0-use.local
   resolution: "@monorepo/common-ui@workspace:common/common-ui"
   dependencies:
-    "@monorepo/common-spi": "*"
+    "@monorepo/common-spi": "workspace:*"
     react: "*"
   peerDependencies:
     react: "*"
@@ -1804,63 +1804,63 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@monorepo/contact-biz@*, @monorepo/contact-biz@workspace:biz/contact-biz":
+"@monorepo/contact-biz@workspace:*, @monorepo/contact-biz@workspace:biz/contact-biz":
   version: 0.0.0-use.local
   resolution: "@monorepo/contact-biz@workspace:biz/contact-biz"
   dependencies:
-    "@monorepo/common-biz": "*"
-    "@monorepo/common-spi": "*"
+    "@monorepo/common-biz": "workspace:*"
+    "@monorepo/common-spi": "workspace:*"
   languageName: unknown
   linkType: soft
 
-"@monorepo/contact-ui@*, @monorepo/contact-ui@workspace:ui/contact-ui":
+"@monorepo/contact-ui@workspace:*, @monorepo/contact-ui@workspace:ui/contact-ui":
   version: 0.0.0-use.local
   resolution: "@monorepo/contact-ui@workspace:ui/contact-ui"
   dependencies:
-    "@monorepo/contact-biz": "*"
+    "@monorepo/contact-biz": "workspace:*"
     mobx-react-lite: "*"
-    react: "*"
-    react-native: "*"
+    react: 19.1.0
+    react-native: 0.81.5
   languageName: unknown
   linkType: soft
 
-"@monorepo/social-biz@*, @monorepo/social-biz@workspace:biz/social-biz":
+"@monorepo/social-biz@workspace:*, @monorepo/social-biz@workspace:biz/social-biz":
   version: 0.0.0-use.local
   resolution: "@monorepo/social-biz@workspace:biz/social-biz"
   dependencies:
-    "@monorepo/common-biz": "*"
-    "@monorepo/common-spi": "*"
+    "@monorepo/common-biz": "workspace:*"
+    "@monorepo/common-spi": "workspace:*"
   languageName: unknown
   linkType: soft
 
-"@monorepo/social-ui@*, @monorepo/social-ui@workspace:ui/social-ui":
+"@monorepo/social-ui@workspace:*, @monorepo/social-ui@workspace:ui/social-ui":
   version: 0.0.0-use.local
   resolution: "@monorepo/social-ui@workspace:ui/social-ui"
   dependencies:
-    "@monorepo/social-biz": "*"
+    "@monorepo/social-biz": "workspace:*"
     mobx-react-lite: "*"
-    react: "*"
-    react-native: "*"
+    react: 19.1.0
+    react-native: 0.81.5
   languageName: unknown
   linkType: soft
 
-"@monorepo/user-biz@*, @monorepo/user-biz@workspace:biz/user-biz":
+"@monorepo/user-biz@workspace:*, @monorepo/user-biz@workspace:biz/user-biz":
   version: 0.0.0-use.local
   resolution: "@monorepo/user-biz@workspace:biz/user-biz"
   dependencies:
-    "@monorepo/common-biz": "*"
-    "@monorepo/common-spi": "*"
+    "@monorepo/common-biz": "workspace:*"
+    "@monorepo/common-spi": "workspace:*"
   languageName: unknown
   linkType: soft
 
-"@monorepo/user-ui@*, @monorepo/user-ui@workspace:ui/user-ui":
+"@monorepo/user-ui@workspace:*, @monorepo/user-ui@workspace:ui/user-ui":
   version: 0.0.0-use.local
   resolution: "@monorepo/user-ui@workspace:ui/user-ui"
   dependencies:
-    "@monorepo/user-biz": "*"
+    "@monorepo/user-biz": "workspace:*"
     mobx-react-lite: "*"
-    react: "*"
-    react-native: "*"
+    react: 19.1.0
+    react-native: 0.81.5
   languageName: unknown
   linkType: soft
 
@@ -1890,13 +1890,6 @@ __metadata:
   version: 0.81.5
   resolution: "@react-native/assets-registry@npm:0.81.5"
   checksum: c92a5731eb755a7f6702efa5568974fe11a58e5cd5b7c25883b55fe8ab0cc606a294d9e2b97afd163cc5619207fc7557f80a4052d990855a890d3694bcf8a635
-  languageName: node
-  linkType: hard
-
-"@react-native/assets-registry@npm:0.83.1":
-  version: 0.83.1
-  resolution: "@react-native/assets-registry@npm:0.83.1"
-  checksum: ec788b086fb1be0813d47660c34cdd758eb54dada0e9e1a2e8b55d888adab3bd9e6431742d645317f94033522805fc2c7902aa9de567d7c77d37b9619d927cd5
   languageName: node
   linkType: hard
 
@@ -1982,23 +1975,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@react-native/codegen@npm:0.83.1":
-  version: 0.83.1
-  resolution: "@react-native/codegen@npm:0.83.1"
-  dependencies:
-    "@babel/core": ^7.25.2
-    "@babel/parser": ^7.25.3
-    glob: ^7.1.1
-    hermes-parser: 0.32.0
-    invariant: ^2.2.4
-    nullthrows: ^1.1.1
-    yargs: ^17.6.2
-  peerDependencies:
-    "@babel/core": "*"
-  checksum: 49c7e79b81d2595df33617b29aea981716ac36d92083301977c896a8299d1e1ce86054a804c85e1411a3732fd4e1b71e6e9edf53830b577ec5a9dd9120ca45a0
-  languageName: node
-  linkType: hard
-
 "@react-native/community-cli-plugin@npm:0.81.5":
   version: 0.81.5
   resolution: "@react-native/community-cli-plugin@npm:0.81.5"
@@ -2022,50 +1998,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@react-native/community-cli-plugin@npm:0.83.1":
-  version: 0.83.1
-  resolution: "@react-native/community-cli-plugin@npm:0.83.1"
-  dependencies:
-    "@react-native/dev-middleware": 0.83.1
-    debug: ^4.4.0
-    invariant: ^2.2.4
-    metro: ^0.83.3
-    metro-config: ^0.83.3
-    metro-core: ^0.83.3
-    semver: ^7.1.3
-  peerDependencies:
-    "@react-native-community/cli": "*"
-    "@react-native/metro-config": "*"
-  peerDependenciesMeta:
-    "@react-native-community/cli":
-      optional: true
-    "@react-native/metro-config":
-      optional: true
-  checksum: 75d2a9e4de37bb4eb59d787e31c12e4e36db363b765d6ceaae68ab1f4c7cad021f9f8358eeef4c795949172d6af94f4d93081f98e4110a39d14868cecfde75bd
-  languageName: node
-  linkType: hard
-
 "@react-native/debugger-frontend@npm:0.81.5":
   version: 0.81.5
   resolution: "@react-native/debugger-frontend@npm:0.81.5"
   checksum: 684f0d562388d336744c68a530801e5d7c9088a76d40e158d20e8a7ed019259ccf6fc20dc0616823d5ce6e8981d302e9a5537032bf3006082ddc1b2734a0d881
-  languageName: node
-  linkType: hard
-
-"@react-native/debugger-frontend@npm:0.83.1":
-  version: 0.83.1
-  resolution: "@react-native/debugger-frontend@npm:0.83.1"
-  checksum: 6eb15797a5a136a99443e9d8ee1da14a22cc3fdf629272811018a046d2d5abc0c9f60ccc41d7f95c5e04fbd361b4cdae924f79b81f7a11bdb119e15a072c08f7
-  languageName: node
-  linkType: hard
-
-"@react-native/debugger-shell@npm:0.83.1":
-  version: 0.83.1
-  resolution: "@react-native/debugger-shell@npm:0.83.1"
-  dependencies:
-    cross-spawn: ^7.0.6
-    fb-dotslash: 0.5.8
-  checksum: 22f45aeb7f3f9f93c7e9615b66bf158e7f3764d5c31e4aea80b85ffef28369d82a2e6208c7dca80e0ceeadf3fa17616f4c90b8fdbab41826a8c72d4ff194309b
   languageName: node
   linkType: hard
 
@@ -2088,37 +2024,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@react-native/dev-middleware@npm:0.83.1":
-  version: 0.83.1
-  resolution: "@react-native/dev-middleware@npm:0.83.1"
-  dependencies:
-    "@isaacs/ttlcache": ^1.4.1
-    "@react-native/debugger-frontend": 0.83.1
-    "@react-native/debugger-shell": 0.83.1
-    chrome-launcher: ^0.15.2
-    chromium-edge-launcher: ^0.2.0
-    connect: ^3.6.5
-    debug: ^4.4.0
-    invariant: ^2.2.4
-    nullthrows: ^1.1.1
-    open: ^7.0.3
-    serve-static: ^1.16.2
-    ws: ^7.5.10
-  checksum: d8439119cd99a8db0649b97a1f459222f49bb9425e1248d1466e4f7f4a104915d1e6ccc11403a5a0f3aa810eea3aa836f921ff11f44c4d3a06769d96083beb86
-  languageName: node
-  linkType: hard
-
 "@react-native/gradle-plugin@npm:0.81.5":
   version: 0.81.5
   resolution: "@react-native/gradle-plugin@npm:0.81.5"
   checksum: e62c3e9f72364064c930b325a6e4714e3d3c8a65c87f5e703e6772fd13110aee70892a6dec41f23dd05fe8cbe731a686c7ec8cbd31d0fedfd85afe32ac3158c1
-  languageName: node
-  linkType: hard
-
-"@react-native/gradle-plugin@npm:0.83.1":
-  version: 0.83.1
-  resolution: "@react-native/gradle-plugin@npm:0.83.1"
-  checksum: dcf126b36fc46d06d2c8e5482a63566aca36273c3b2da79c67e158ea82f25445775456077afc1fbaf0c198d3307aa94bda814d177c31a149fc1ee06ab0614105
   languageName: node
   linkType: hard
 
@@ -2129,24 +2038,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@react-native/js-polyfills@npm:0.83.1":
-  version: 0.83.1
-  resolution: "@react-native/js-polyfills@npm:0.83.1"
-  checksum: 1c3fbceac6371252d6e54f9e76b852bfaec7a7472455f9856467dd73a87b8445eda03fb38fc65bc9abd76606e6e52041c754db41f2a23c74dbf5e052e9af129a
-  languageName: node
-  linkType: hard
-
 "@react-native/normalize-colors@npm:0.81.5":
   version: 0.81.5
   resolution: "@react-native/normalize-colors@npm:0.81.5"
   checksum: 26b4d1ec6e0fcd1cc0e72a3a6039d7b759aecdeb6ffce4f906efcaefc1e5519ec3630c0e7f80ced2a5917b9fca22b06570d89847a03d800010ce6202c3dd5e39
-  languageName: node
-  linkType: hard
-
-"@react-native/normalize-colors@npm:0.83.1":
-  version: 0.83.1
-  resolution: "@react-native/normalize-colors@npm:0.83.1"
-  checksum: dd87c889218522affe58059d424404cee28f168bc3641f015ee2620c55b3e29930d279eed6916f866c166bb53d425cd160ccfaab546a6123b6c74e9931eac5d1
   languageName: node
   linkType: hard
 
@@ -2164,23 +2059,6 @@ __metadata:
     "@types/react":
       optional: true
   checksum: c3dc4f36dca2ced9ec7cdaaa0f262d0ca2387d348f7d97673466f4704eb8db38eeb8124852d225e1a18aeed4431d3ae112189af436e4d2238cdef65c9bbd35ae
-  languageName: node
-  linkType: hard
-
-"@react-native/virtualized-lists@npm:0.83.1":
-  version: 0.83.1
-  resolution: "@react-native/virtualized-lists@npm:0.83.1"
-  dependencies:
-    invariant: ^2.2.4
-    nullthrows: ^1.1.1
-  peerDependencies:
-    "@types/react": ^19.2.0
-    react: "*"
-    react-native: "*"
-  peerDependenciesMeta:
-    "@types/react":
-      optional: true
-  checksum: 35205e505c53ff95c71434c82d02d11a454c28d603189b84c83207fa121874d3c6e5a0b0605495fbaa6eef797a71aa42df8d1780e2e2c64ee1e6b2548a815e27
   languageName: node
   linkType: hard
 
@@ -2564,8 +2442,8 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "app-shell@workspace:app-shell"
   dependencies:
-    "@monorepo/common-react-native": "*"
-    "@monorepo/common-ui-react-native": "*"
+    "@monorepo/common-react-native": "workspace:*"
+    "@monorepo/common-ui-react-native": "workspace:*"
     expo: ~54.0.31
     expo-status-bar: ~3.0.9
     react: 19.1.0
@@ -2710,15 +2588,6 @@ __metadata:
   dependencies:
     hermes-parser: 0.29.1
   checksum: bbb1eed253b4255f8c572e1cb2664868d9aa2238363e48a2d1e95e952b2c1d59e86a7051f44956407484df2c9bc6623608740eec10e2095946d241b795262cec
-  languageName: node
-  linkType: hard
-
-"babel-plugin-syntax-hermes-parser@npm:0.32.0":
-  version: 0.32.0
-  resolution: "babel-plugin-syntax-hermes-parser@npm:0.32.0"
-  dependencies:
-    hermes-parser: 0.32.0
-  checksum: ec76abeefabf940e2d571db3b47d022a9be7602286133291e8e047d4855af6a8afc079e4631bc9a56209d751fad54b5199932a55753b1e2b56a719d20e2d5065
   languageName: node
   linkType: hard
 
@@ -3232,7 +3101,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"cross-spawn@npm:^7.0.3, cross-spawn@npm:^7.0.6":
+"cross-spawn@npm:^7.0.3":
   version: 7.0.6
   resolution: "cross-spawn@npm:7.0.6"
   dependencies:
@@ -3614,7 +3483,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"expo@npm:*, expo@npm:~54.0.31":
+"expo@npm:~54.0.31":
   version: 54.0.31
   resolution: "expo@npm:54.0.31"
   dependencies:
@@ -3678,15 +3547,6 @@ __metadata:
   version: 2.1.0
   resolution: "fast-json-stable-stringify@npm:2.1.0"
   checksum: b191531e36c607977e5b1c47811158733c34ccb3bfde92c44798929e9b4154884378536d26ad90dfecd32e1ffc09c545d23535ad91b3161a27ddbb8ebe0cbecb
-  languageName: node
-  linkType: hard
-
-"fb-dotslash@npm:0.5.8":
-  version: 0.5.8
-  resolution: "fb-dotslash@npm:0.5.8"
-  bin:
-    dotslash: bin/dotslash
-  checksum: 5678efe96898294e41c983cb8ea28952539566df5f8bfd2913e8e146425d7d9999d2c458bb4f3e0b07b36b5bcd23cada0868d94509c8b2d4b17de8bf0641775a
   languageName: node
   linkType: hard
 
@@ -3921,13 +3781,6 @@ __metadata:
   dependencies:
     function-bind: ^1.1.2
   checksum: e8516f776a15149ca6c6ed2ae3110c417a00b62260e222590e54aa367cbcd6ed99122020b37b7fbdf05748df57b265e70095d7bf35a47660587619b15ffb93db
-  languageName: node
-  linkType: hard
-
-"hermes-compiler@npm:0.14.0":
-  version: 0.14.0
-  resolution: "hermes-compiler@npm:0.14.0"
-  checksum: 5b614ebe621e92550efd77a6aefe85d9cbab865386dc36de9895d4684ba0af13623d045b99f5b834f91a42ba3f00982462908eaf7cb6c8423056e9d5c8280ab3
   languageName: node
   linkType: hard
 
@@ -4673,7 +4526,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"metro-config@npm:0.83.3, metro-config@npm:^0.83.1, metro-config@npm:^0.83.3":
+"metro-config@npm:0.83.3, metro-config@npm:^0.83.1":
   version: 0.83.3
   resolution: "metro-config@npm:0.83.3"
   dependencies:
@@ -4689,7 +4542,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"metro-core@npm:0.83.3, metro-core@npm:^0.83.1, metro-core@npm:^0.83.3":
+"metro-core@npm:0.83.3, metro-core@npm:^0.83.1":
   version: 0.83.3
   resolution: "metro-core@npm:0.83.3"
   dependencies:
@@ -4736,7 +4589,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"metro-runtime@npm:0.83.3, metro-runtime@npm:^0.83.1, metro-runtime@npm:^0.83.3":
+"metro-runtime@npm:0.83.3, metro-runtime@npm:^0.83.1":
   version: 0.83.3
   resolution: "metro-runtime@npm:0.83.3"
   dependencies:
@@ -4746,7 +4599,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"metro-source-map@npm:0.83.3, metro-source-map@npm:^0.83.1, metro-source-map@npm:^0.83.3":
+"metro-source-map@npm:0.83.3, metro-source-map@npm:^0.83.1":
   version: 0.83.3
   resolution: "metro-source-map@npm:0.83.3"
   dependencies:
@@ -4815,7 +4668,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"metro@npm:0.83.3, metro@npm:^0.83.1, metro@npm:^0.83.3":
+"metro@npm:0.83.3, metro@npm:^0.83.1":
   version: 0.83.3
   resolution: "metro@npm:0.83.3"
   dependencies:
@@ -5060,6 +4913,12 @@ __metadata:
 "mono-repo-antigravity@workspace:.":
   version: 0.0.0-use.local
   resolution: "mono-repo-antigravity@workspace:."
+  dependencies:
+    "@types/react": ~19.1.10
+    expo: ~54.0.31
+    react: 19.1.0
+    react-native: 0.81.5
+    typescript: ~5.9.2
   languageName: unknown
   linkType: soft
 
@@ -5658,57 +5517,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-native@npm:*":
-  version: 0.83.1
-  resolution: "react-native@npm:0.83.1"
-  dependencies:
-    "@jest/create-cache-key-function": ^29.7.0
-    "@react-native/assets-registry": 0.83.1
-    "@react-native/codegen": 0.83.1
-    "@react-native/community-cli-plugin": 0.83.1
-    "@react-native/gradle-plugin": 0.83.1
-    "@react-native/js-polyfills": 0.83.1
-    "@react-native/normalize-colors": 0.83.1
-    "@react-native/virtualized-lists": 0.83.1
-    abort-controller: ^3.0.0
-    anser: ^1.4.9
-    ansi-regex: ^5.0.0
-    babel-jest: ^29.7.0
-    babel-plugin-syntax-hermes-parser: 0.32.0
-    base64-js: ^1.5.1
-    commander: ^12.0.0
-    flow-enums-runtime: ^0.0.6
-    glob: ^7.1.1
-    hermes-compiler: 0.14.0
-    invariant: ^2.2.4
-    jest-environment-node: ^29.7.0
-    memoize-one: ^5.0.0
-    metro-runtime: ^0.83.3
-    metro-source-map: ^0.83.3
-    nullthrows: ^1.1.1
-    pretty-format: ^29.7.0
-    promise: ^8.3.0
-    react-devtools-core: ^6.1.5
-    react-refresh: ^0.14.0
-    regenerator-runtime: ^0.13.2
-    scheduler: 0.27.0
-    semver: ^7.1.3
-    stacktrace-parser: ^0.1.10
-    whatwg-fetch: ^3.0.0
-    ws: ^7.5.10
-    yargs: ^17.6.2
-  peerDependencies:
-    "@types/react": ^19.1.1
-    react: ^19.2.0
-  peerDependenciesMeta:
-    "@types/react":
-      optional: true
-  bin:
-    react-native: cli.js
-  checksum: 9de956e38287afb5d989a1dde5d5488d6c2499f6acb90d07a9526e92c0822b0c9884cd871cfe42daacc2f006bc95acc8d395ba794af415758b2a8a7e8ca1cce8
-  languageName: node
-  linkType: hard
-
 "react-native@npm:0.81.5":
   version: 0.81.5
   resolution: "react-native@npm:0.81.5"
@@ -5763,13 +5571,6 @@ __metadata:
   version: 0.14.2
   resolution: "react-refresh@npm:0.14.2"
   checksum: d80db4bd40a36dab79010dc8aa317a5b931f960c0d83c4f3b81f0552cbcf7f29e115b84bb7908ec6a1eb67720fff7023084eff73ece8a7ddc694882478464382
-  languageName: node
-  linkType: hard
-
-"react@npm:*":
-  version: 19.2.3
-  resolution: "react@npm:19.2.3"
-  checksum: 506e369ae13cb46b7f303c0201aadf856642f482cdf5b1c3730c3a6d1762fd5a3ae1dd31196a4686bfbbe56456dcd0c48a4656c75cbcb45620e3028c54789ae9
   languageName: node
   linkType: hard
 
@@ -5987,13 +5788,6 @@ __metadata:
   version: 0.26.0
   resolution: "scheduler@npm:0.26.0"
   checksum: c63a9f1c0e5089b537231cff6c11f75455b5c8625ae09535c1d7cd0a1b0c77ceecdd9f1074e5e063da5d8dc11e73e8033dcac3361791088be08a6e60c0283ed9
-  languageName: node
-  linkType: hard
-
-"scheduler@npm:0.27.0":
-  version: 0.27.0
-  resolution: "scheduler@npm:0.27.0"
-  checksum: 92644ead0a9443e20f9d24132fe93675b156209b9eeb35ea245f8a86768d0cc0fcca56f341eeef21d9b6dd8e72d6d5e260eb5a41d34b05cd605dd45a29f572ef
   languageName: node
   linkType: hard
 

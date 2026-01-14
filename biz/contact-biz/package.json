@@ -4,7 +4,7 @@
   "main": "src/index.ts",
   "types": "src/index.ts",
   "dependencies": {
-    "@monorepo/common-biz": "*",
-    "@monorepo/common-spi": "*"
+    "@monorepo/common-biz": "workspace:*",
+    "@monorepo/common-spi": "workspace:*"
   }
 }
