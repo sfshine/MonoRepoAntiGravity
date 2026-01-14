@@ -1,0 +1,10 @@
+{
+  "platforms": ["ios", "android"],
+  "android": {
+    "package": "com.monorepo.commonreactnative",
+    "modules": ["CommonReactNativeModule"]
+  },
+  "ios": {
+    "modules": ["CommonReactNativeModule"]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "platforms": ["ios", "android"],
+  "android": {
+    "package": "com.monorepo.commonuireactnative",
+    "modules": ["CommonUIReactNativeModule"],
+    "viewManagers": ["CommonNativeView"]
+  },
+  "ios": {
+    "modules": ["CommonUIReactNativeModule"],
+    "viewManagers": ["CommonNativeView"]
+  }
+}

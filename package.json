@@ -1,0 +1,15 @@
+{
+  "name": "mono-repo-antigravity",
+  "private": true,
+  "workspaces": [
+    "app-shell",
+    "ui/*",
+    "biz/*",
+    "common/*",
+    "platform/*"
+  ],
+  "scripts": {
+    "start": "yarn workspace app-ui start"
+  },
+  "packageManager": "yarn@3.6.1"
+}

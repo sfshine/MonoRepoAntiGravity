@@ -1,0 +1,14 @@
+{
+  "name": "@monorepo/common-biz",
+  "version": "0.0.1",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "dependencies": {
+    "mobx": "^6.10.0",
+    "mobx-react-lite": "^4.0.0",
+    "react": "*"
+  },
+  "peerDependencies": {
+    "react": "*"
+  }
+}

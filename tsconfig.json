@@ -1,0 +1,33 @@
+{
+  "compilerOptions": {
+    "target": "esnext",
+    "module": "esnext",
+    "lib": ["esnext"],
+    "jsx": "react-native",
+    "moduleResolution": "node",
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "allowSyntheticDefaultImports": true,
+    "esModuleInterop": true,
+    "baseUrl": ".",
+    "paths": {
+      "@monorepo/common-spi": ["common/common-spi/src/index"],
+      "@monorepo/common-utils": ["common/common-utils/src/index"],
+      "@monorepo/common-biz": ["common/common-biz/src/index"],
+      "@monorepo/common-ui": ["common/common-ui/src/index"],
+      "@monorepo/common-react-native": ["platform/common-react-native/src/index"],
+      "@monorepo/common-ui-react-native": ["platform/common-ui-react-native/src/index"],
+      "@monorepo/app-biz": ["biz/app-biz/src/index"],
+      "@monorepo/user-biz": ["biz/user-biz/src/index"],
+      "@monorepo/chat-biz": ["biz/chat-biz/src/index"],
+      "@monorepo/contact-biz": ["biz/contact-biz/src/index"],
+      "@monorepo/social-biz": ["biz/social-biz/src/index"],
+      "@monorepo/chat-ui": ["ui/chat-ui/src/index"],
+      "@monorepo/user-ui": ["ui/user-ui/src/index"],
+      "@monorepo/contact-ui": ["ui/contact-ui/src/index"],
+      "@monorepo/social-ui": ["ui/social-ui/src/index"],
+      "@monorepo/app-ui": ["ui/app-ui/src/index"]
+    }
+  },
+  "exclude": ["node_modules", "babel.config.js", "metro.config.js", "jest.config.js"]
+}
